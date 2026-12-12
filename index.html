@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sola Andata – una vita tra le capitali</title>
+  <meta name="description" content="Gioco di simulazione e cultura: lavora, impara lingue e ricette, trasferisciti tra le capitali d'Europa partendo da Roma.">
+  <meta name="theme-color" content="#1f232b">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-scheda="citta" class="in-avvio">
+  <div id="avvio"></div>
+
+  <div id="app">
+    <header id="tabellone"></header>
+    <main id="corpo">
+      <section id="vista-mappa" aria-label="Mappa"><div id="mappa"></div></section>
+      <section id="pannello">
+        <nav id="schede-alto" aria-label="Sezioni del gioco"></nav>
+        <div id="contenuto"></div>
+      </section>
+    </main>
+    <nav id="schede" aria-label="Sezioni del gioco"></nav>
+  </div>
+
+  <div id="modale-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <noscript>Per giocare a Sola Andata serve JavaScript.</noscript>
+
+  <!-- motore e dati -->
+  <script src="js/core/base.js"></script>
+  <script src="js/data/lingue.js"></script>
+  <script src="js/data/frasari.js"></script>
+  <script src="js/data/gioco.js"></script>
+  <script src="js/data/europa1.js"></script>
+  <script src="js/data/europa2.js"></script>
+  <script src="js/data/europa3.js"></script>
+  <script src="js/data/mondo.js"></script>
+  <script src="js/data/viaggi.js"></script>
+  <script src="js/data/weekend1.js"></script>
+  <script src="js/data/weekend2.js"></script>
+  <script src="js/data/weekend3.js"></script>
+  <script src="js/data/weekend4.js"></script>
+  <script src="js/data/nozioni.js"></script>
+  <script src="js/data/mapdata.js"></script>
+  <script src="js/data/bandiere.js"></script>
+  <script src="js/core/engine.js"></script>
+  <script src="js/core/wiki.js"></script>
+  <script src="js/core/audio.js"></script>
+  <!-- interfaccia -->
+  <script src="js/ui/ui.js"></script>
+  <script src="js/ui/lingue.js"></script>
+  <script src="js/ui/benvenuto.js"></script>
+  <script src="js/ui/weekend.js"></script>
+  <script src="js/ui/respiro.js"></script>
+  <script src="js/ui/guida.js"></script>
+  <script src="js/ui/schede.js"></script>
+  <script src="js/ui/mappa.js"></script>
+  <script src="js/ui/giochi.js"></script>
+  <script src="js/ui/avvio.js"></script>
+  <script src="js/ui/app.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

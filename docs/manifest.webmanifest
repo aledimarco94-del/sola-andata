@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Sola Andata – una vita tra le capitali",
+  "short_name": "Sola Andata",
+  "description": "Gioco di simulazione e cultura: lavora, impara lingue e ricette, trasferisciti tra le capitali partendo da Roma.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f232b",
+  "theme_color": "#1f232b",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icone/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

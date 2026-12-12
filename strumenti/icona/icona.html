@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../css/fonts.css">
+<style>
+  html, body { margin: 0; background: transparent; }
+  /* 1024 × 1024: tutto il disegno sta nel cerchio sicuro delle icone adattive di Android (raggio 40%) */
+  .icona { width: 1024px; height: 1024px; background: #1f232b; position: relative; overflow: hidden; }
+  .icona.tonda { border-radius: 224px; }
+  .tessere { position: absolute; left: 50%; top: 262px; transform: translateX(-50%); display: flex; gap: 36px; }
+  .tessera {
+    width: 280px; height: 380px; border-radius: 26px; position: relative; overflow: hidden;
+    background: linear-gradient(#383e48 0 50%, #2c3139 50% 100%);
+    box-shadow: 0 14px 0 #15181d;
+    display: grid; place-items: center;
+    font: 700 330px/1 'Barlow Semi Condensed', sans-serif; color: #f3f0e6; letter-spacing: 0;
+  }
+  .tessera span { transform: translateY(6px); }
+  .tessera::after { content: ''; position: absolute; left: 0; right: 0; top: calc(50% - 6px); height: 12px; background: #15181d; }
+  .freccia { position: absolute; left: 50%; top: 714px; transform: translateX(-50%); width: 420px; height: 64px; }
+</style></head>
+<body>
+<div class="icona" id="icona">
+  <div class="tessere"><div class="tessera"><span>S</span></div><div class="tessera"><span>A</span></div></div>
+  <svg class="freccia" viewBox="0 0 420 64" aria-hidden="true">
+    <path d="M18 32 H360" stroke="#f2b705" stroke-width="34" stroke-linecap="round"/>
+    <path d="M322 4 L408 32 L322 60 Z" fill="#f2b705" stroke="#f2b705" stroke-width="8" stroke-linejoin="round"/>
+  </svg>
+</div>
+</body></html>
